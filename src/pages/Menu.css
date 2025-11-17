@@ -1,0 +1,321 @@
+.menu-page {
+    display: flex;
+    height: calc(100vh - 160px);
+    background-color: #f5f5f5;
+}
+
+.menu-left {
+    width: 30%;
+    height: 100%;
+    padding: 20px 20px 60px 20px;
+    box-sizing: border-box;
+}
+
+.menu-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    height: 100%;
+}
+
+.menu-card h2 {
+    margin-bottom: 10px;
+}
+
+.menu-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.menu-card li {
+    padding: 6px 5px;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-bottom: 4px;
+}
+
+.menu-card li.selected {
+    background-color: #e6f0ff;
+    font-weight: 600;
+}
+
+.menu-right {
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.top-cards {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    height: 15%;
+}
+
+.top-card {
+    background: #fff;
+    flex: 1;
+    margin-right: 10px;
+    padding: 10px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.top-card:last-child {
+    margin-right: 0;
+}
+
+.top-title {
+    color: gray;
+    font-size: 14px;
+    margin-bottom: 4px;
+}
+
+.top-number {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.bottom-content {
+    flex: 1;
+    background: #fff;
+    border-radius: 8px;
+    padding: 20px;
+    overflow-y: auto;
+}
+
+.create-post h2 {
+    margin-bottom: 15px;
+}
+
+.post-title {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+.post-content {
+    width: 100%;
+    min-height: 150px;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+    resize: vertical;
+}
+
+.post-meta {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+    flex-wrap: wrap;
+}
+
+.meta-box {
+    flex: 1;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+    min-height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.upload-box {
+    background: #f0f0f0;
+    color: #555;
+    font-size: 14px;
+    justify-content: flex-start;
+    padding-left: 10px;
+}
+
+.post-buttons {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.btn-outline-green {
+    padding: 8px 14px;
+    border: 2px solid hsl(145, 65%, 31%);
+    color: hsl(145, 65%, 31%);
+    border-radius: 6px;
+    cursor: pointer;
+    background: #fff;
+}
+
+.btn-green {
+    padding: 8px 14px;
+    background: hsl(145, 65%, 31%);
+    color: #fff;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+}
+
+.escolhas-editor h2 {
+    margin-bottom: 15px;
+}
+
+.search-escolhas {
+    width: 100%;
+    padding: 8px 12px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+.escolhas-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+.escolhas-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 12px;
+    border-bottom: 1px solid #ccc;
+}
+
+.post-name {
+    font-weight: 500;
+    color: #333;
+}
+
+.btn-agendar {
+    padding: 5px 12px;
+    border: 2px solid hsl(145, 65%, 31%);
+    border-radius: 8px;
+    background: #fff;
+    color: hsl(145, 65%, 31%);
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+.usuarios-page h2 {
+    margin-bottom: 15px;
+}
+
+.search-usuarios {
+    width: 100%;
+    padding: 8px 12px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+.usuarios-header {
+    display: flex;
+    font-weight: 600;
+    border-bottom: 2px solid #ccc;
+    padding: 8px 12px;
+    gap: 10px;
+}
+
+.usuarios-header .col {
+    flex: 1;
+}
+
+.usuarios-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.usuarios-row {
+    display: flex;
+    align-items: center;
+    padding: 8px 12px;
+    gap: 10px;
+    border-bottom: 1px solid #ccc;
+}
+
+.usuarios-row .col {
+    flex: 1;
+    color: #333;
+}
+
+.btn-bloquear {
+    padding: 5px 12px;
+    border: 2px solid hsl(145, 65%, 31%);
+    border-radius: 8px;
+    background: #fff;
+    color: hsl(145, 65%, 31%);
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+.fila-revisao-page h2 {
+    margin-bottom: 15px;
+}
+
+.search-fila {
+    width: 100%;
+    padding: 8px 12px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+.fila-header {
+    display: flex;
+    font-weight: 600;
+    border-bottom: 2px solid #ccc;
+    padding: 8px 12px;
+    gap: 10px;
+}
+
+.fila-header .col {
+    flex: 1;
+}
+
+.fila-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.fila-row {
+    display: flex;
+    align-items: center;
+    padding: 8px 12px;
+    gap: 10px;
+    border-bottom: 1px solid #ccc;
+}
+
+.fila-row .col {
+    flex: 1;
+    color: #333;
+}
+
+.actions {
+    display: flex;
+    gap: 8px;
+}
+
+.btn-action {
+    padding: 5px 12px;
+    border: 2px solid hsl(145, 65%, 31%);
+    border-radius: 8px;
+    background: #fff;
+    color: hsl(145, 65%, 31%);
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.2s;
+}

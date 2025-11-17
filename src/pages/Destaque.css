@@ -1,0 +1,43 @@
+.destaque-page {
+    padding: 20px;
+    background-color: #f5f5f5;
+    min-height: 100%;
+}
+
+.destaque-page h1 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.posts-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.post-card {
+    background-color: #fff;
+    width: calc(33.333% - 13.33px);
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+.placeholder-img {
+    background-color: #babcbd;
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    color: #333;
+}
+
+.post-title {
+    padding: 10px;
+    font-weight: 600;
+    text-align: left;
+}

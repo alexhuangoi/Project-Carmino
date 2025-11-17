@@ -1,0 +1,53 @@
+.assinar-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+    background-color: #f5f5f5;
+    padding: 20px;
+  }
+  
+  .assinar-card {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 400px;
+  }
+  
+  .assinar-card h2 {
+    font-size: 24px;
+    margin-bottom: 15px;
+  }
+  
+  .email-input {
+    width: 100%;
+    padding: 8px 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  
+  .checkbox-label {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    margin-bottom: 10px;
+  }
+  
+  .checkbox-label input {
+    margin-right: 8px;
+    width: 14px;
+    height: 14px;
+  }
+  
+  /* 按钮靠左，不占满宽度 */
+  .assinar-btn {
+    padding: 8px 16px;
+    background-color: hsl(145, 65%, 31%);
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  

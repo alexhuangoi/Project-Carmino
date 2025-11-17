@@ -1,0 +1,49 @@
+.criar-page {
+    padding: 40px;
+    min-height: 400px;
+    background: #f5f5f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .criar-box {
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    width: 400px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  }
+  
+  .criar-box h2 {
+    margin-bottom: 20px;
+    text-align: left;
+  }
+  
+  .criar-input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+  }
+  
+  .checkbox-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+  
+  .btn-cadastrar {
+    padding: 10px 20px;
+    background: hsl(145, 65%, 31%);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+    text-align: left; /* 靠左 */
+  }
+  
